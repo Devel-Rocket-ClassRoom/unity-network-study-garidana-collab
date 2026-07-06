@@ -620,9 +620,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1011397699}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 29c34a591fca48249977bcceb3c7c2c8, type: 3}
+  m_Script: {fileID: 11500000, guid: c539a3df83187ef48af3c25ec9610f86, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ConnectionMenu
+  m_EditorClassIdentifier: Assembly-CSharp::RelayBootstrap
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
