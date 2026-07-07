@@ -33,10 +33,10 @@ public class PlayerStats : NetworkBehaviour
         if (keyboard == null)
             return;
 
-        if (keyboard.spaceKey.wasPressedThisFrame)
-            m_Score.Value += m_ScorePerPress;
-        if (keyboard.hKey.wasPressedThisFrame)
-            m_Hp.Value -= 5;
+        // if (keyboard.spaceKey.wasPressedThisFrame)
+        //     m_Score.Value += m_ScorePerPress;
+        // if (keyboard.hKey.wasPressedThisFrame)
+        //     m_Hp.Value -= 5;
     }
 
     public override void OnNetworkSpawn()

@@ -33,13 +33,13 @@ public class Scoreboard : NetworkBehaviour
     {
         for( int i = 0; i < entries.Count; ++i)
         {
-            if (entries[i].clientId == clientId)
+            if (entries[i].ClientId == clientId)
                 return;
         }
 
         var entry = new ScoreEntry
         {
-            clientId = clientId,
+            ClientId = clientId,
             name = new FixedString32Bytes($"Player {clientId}"),
             score = 0
         };
@@ -57,7 +57,7 @@ public class Scoreboard : NetworkBehaviour
     {
         for (int i = 0; i <entries.Count; i++)
         {
-            Debug.Log($"{entries[i].clientId} / {entries[i].name} / {entries[i].score}");
+            Debug.Log($"{entries[i].ClientId} / {entries[i].name} / {entries[i].score}");
         }
     }
 

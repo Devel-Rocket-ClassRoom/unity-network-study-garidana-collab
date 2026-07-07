@@ -16,7 +16,9 @@ GameObject:
   - component: {fileID: 5586037465931399167}
   - component: {fileID: 4365980064685315915}
   - component: {fileID: -5339100362917503853}
-  - component: {fileID: -2095831556654328262}
+  - component: {fileID: 8618910682706011651}
+  - component: {fileID: -4484141281052161835}
+  - component: {fileID: 1724386145631271692}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -206,7 +208,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetworkStudy.Student.MyPlayerMovement
   ShowTopMostFoldoutHeaderGroup: 1
   m_MoveSpeed: 5
-  m_RotateSpeed: 120
+  m_RotateSpeed: 400
 --- !u!114 &-5339100362917503853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -222,7 +224,38 @@ MonoBehaviour:
   ShowTopMostFoldoutHeaderGroup: 1
   m_ScorePerPress: 1
   m_StartHealth: 100
---- !u!114 &-2095831556654328262
+--- !u!114 &8618910682706011651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 72827923331183965}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed28007c09049c44f991e756eedadac4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RPCDemo
+  ShowTopMostFoldoutHeaderGroup: 1
+  m_ActionId: 1
+--- !u!114 &-4484141281052161835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 72827923331183965}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ebd4254d1cbdb642a20083c8d69b926, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NetworkStudy.Gameplay.CoinCollector
+  ShowTopMostFoldoutHeaderGroup: 1
+  m_PickupSearchRadius: 2
+  coinLayer:
+    serializedVersion: 2
+    m_Bits: 128
+--- !u!114 &1724386145631271692
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -231,11 +264,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 72827923331183965}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ed28007c09049c44f991e756eedadac4, type: 3}
+  m_Script: {fileID: 11500000, guid: f13cd98c410eb8c4e83fda3ac2cc3b56, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RPCDemo
+  m_EditorClassIdentifier: Assembly-CSharp::PhysicsKicker
   ShowTopMostFoldoutHeaderGroup: 1
-  m_ActionId: 1
+  m_KickRadius: 3
+  m_KickForce: 3
+  m_Upward: 0
 --- !u!1 &5034526261796394869
 GameObject:
   m_ObjectHideFlags: 0
